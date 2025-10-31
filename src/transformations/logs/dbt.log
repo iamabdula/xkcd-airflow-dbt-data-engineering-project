@@ -1,0 +1,31 @@
+[0m00:07:45.395958 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10453e5d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105263500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105263230>]}
+
+
+============================== 00:07:45.399605 | 6bbea462-7b6d-488c-80cb-cc995271038e ==============================
+[0m00:07:45.399605 [info ] [MainThread]: Running with dbt=1.10.13
+[0m00:07:45.400076 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'version_check': 'True', 'warn_error': 'None', 'quiet': 'False', 'use_colors': 'True', 'invocation_command': 'dbt init xkcd_dbt', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'fail_fast': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'printer_width': '80', 'write_json': 'True', 'log_cache_events': 'False', 'debug': 'False', 'empty': 'None', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'use_experimental_parser': 'False', 'static_parser': 'True', 'no_print': 'None', 'profiles_dir': '/Users/abdullahbinmasood/.dbt'}
+[0m00:07:45.410598 [info ] [MainThread]: Creating dbt configuration folder at /Users/abdullahbinmasood/.dbt
+[0m00:07:45.411719 [debug] [MainThread]: Starter project path: /Users/abdullahbinmasood/Documents/appl/aworx/dev/JET/xkcd_pipeline/venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m00:07:45.415697 [info ] [MainThread]: 
+Your new dbt project "xkcd_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:07:45.416354 [info ] [MainThread]: Setting up your profile.
+[0m00:08:07.296062 [info ] [MainThread]: Profile xkcd_dbt written to /Users/abdullahbinmasood/.dbt/profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m00:08:07.317544 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 21.966587, "process_in_blocks": "0", "process_kernel_time": 0.155757, "process_mem_max_rss": "106627072", "process_out_blocks": "0", "process_user_time": 0.777096}
+[0m00:08:07.318494 [debug] [MainThread]: Command `dbt init` succeeded at 00:08:07.318382 after 21.97 seconds
+[0m00:08:07.318841 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1050524e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10520c530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1050e9430>]}
+[0m00:08:07.319152 [debug] [MainThread]: Flushing usage events
+[0m00:08:07.962918 [debug] [MainThread]: An error was encountered while trying to flush usage events

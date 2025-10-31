@@ -1,0 +1,2 @@
+db_url: sqlite:///local.db
+log_level: DEBUG

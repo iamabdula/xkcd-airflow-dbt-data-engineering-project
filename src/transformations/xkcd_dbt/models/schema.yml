@@ -1,0 +1,13 @@
+version: 2
+models:
+  - name: dim_comic
+    columns:
+      - name: comic_num
+        tests: [unique, not_null]
+  - name: fact_comic_stats
+    columns:
+      - name: comic_num
+        tests: [not_null]
+      - name: review_score
+        tests:
+          - not_null

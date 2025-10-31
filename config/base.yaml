@@ -1,0 +1,4 @@
+db_url: postgresql+psycopg2://user:pass@localhost:5432/xkcd
+log_level: INFO
+retries: 3
+retry_delay: 2

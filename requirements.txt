@@ -1,0 +1,9 @@
+pydantic
+dynaconf
+SQLAlchemy
+psycopg2-binary
+requests
+tenacity
+python-dotenv
+loguru
+apache-airflow==2.9.3
